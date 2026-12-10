@@ -22,6 +22,13 @@
 - Artificial Intelligence
 - Backend Development
 
+  
+## Current Focus
+
+-🚀 Building software projects with Python and Java
+-🧠 Learning Machine Learning and Artificial Intelligence
+-📚 Strengthening Data Structures & Algorithms
+
 ## Goals
 
 - Build real-world software applications
