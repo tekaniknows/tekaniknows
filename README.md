@@ -2,7 +2,7 @@
 
 ## About Me
 
-🎓 ICT Application Development Student
+🎓 IT Student
 
 💻 Aspiring Software Engineer, Machine Learning Engineer & AI Engineer
 
