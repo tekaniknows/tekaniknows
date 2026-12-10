@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Tekani Fortune Hlongwane 👋
 
-<!--
-**tekaniknows/tekaniknows** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+🎓 ICT Application Development Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Aspiring Software Engineer, Machine Learning Engineer & AI Engineer
+
+🌍 Based in Polokwane South Africa
+
+## Tech Stack
+
+- Python
+- Java
+- SQL
+- Git & GitHub
+
+## Currently Learning
+
+- Data Structures & Algorithms
+- Machine Learning
+- Artificial Intelligence
+- Backend Development
+
+## Goals
+
+- Build real-world software applications
+- Develop Machine Learning solutions
+- Create AI-powered systems
+- Contribute to open-source projects
+
+## Connect With Me
+
+- LinkedIn https://www.linkedin.com/in/tekani-hlongwane-95598a31a/
+- Email: info.tekani1@gmail.com
