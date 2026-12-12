@@ -1,12 +1,12 @@
-# Hi, I'm Tekani Fortune Hlongwane 👋
+# Hi, I'm Tekani Fortune Hlongwane 
 
 ## About Me
 
-🎓 IT Student
+IT Student
 
-💻 Aspiring Software Engineer, Machine Learning Engineer & AI Engineer
+Aspiring Software Engineer, Machine Learning Engineer & AI Engineer
 
-🌍 Based in Polokwane South Africa
+Based in Polokwane South Africa
 
 ## Tech Stack
 
