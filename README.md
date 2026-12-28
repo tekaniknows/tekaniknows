@@ -1,18 +1,15 @@
-# Hi, I'm Tekani Fortune Hlongwane
 
-**IT Student | Full-Stack Development & Applied AI**
+# Hi, I'm Tekani Fortune Hlongwane 👋
 
-I'm an IT Student, based in Polokwane, South Africa. I'm building practical software solutions and developing my expertise in full-stack engineering, artificial intelligence and machine learning.
+IT Student | Full-Stack Developer | Founder of TFA | AI & Machine Learning
 
-- Founder & Platform Developer of Tertiary For All (TFA)
-- 3rd Place — Hack4Dev Data Science Hackathon 2026 (Team)
-- Expected graduation: 2027
+I'm an IT student, passionate about software engineering, artificial intelligence and building technology that solves real-world problems.
 
 ## Featured Projects
 
 ### Tertiary For All (TFA)
 
-A live university and college application assistance platform built for South African students.
+A full-stack tertiary education application assistance platform for South African students, supporting 76 universities and TVET colleges.
 
 **Features:**
 - Student registration and authentication
@@ -21,41 +18,71 @@ A live university and college application assistance platform built for South Af
 - Secure document management
 - Staff and manager dashboards
 - Automated email notifications
+- Smart Match application recommendations
 
 **Technologies:** JavaScript, HTML, CSS, PostgreSQL, Supabase, Cloudflare Pages and Brevo.
 
-[Visit TFA](https://tertiaryforall.co.za)
+[Live Platform](https://tertiaryforall.co.za) | [Technical Showcase](https://github.com/tekaniknows/tertiary-for-all)
 
-### Hack4Dev — Building Age Classification
+### AmanziWatch
 
-Awarded third place as a team in the 2026 Hack4Dev Data Science Hackathon.
+A full-stack water monitoring and early-warning prototype inspired by my participation in the 2026 MICT SETA National Skills Challenge Hackathon.
 
-Developed a machine learning pipeline using satellite-derived features to classify building construction periods, exploring cross-city model transfer between Madrid and Amsterdam.
+**Features:**
+- Simulated IoT sensor integration
+- Water level monitoring
+- Water depletion forecasting
+- Potential leak detection
+- Sensor offline detection
+- Automated alerts
+- Refill tracking
+- Responsive monitoring dashboard
 
-The reference ensemble achieved 70.62% average macro F1 across five label budgets.
+**Technologies:** Python, FastAPI, React, TypeScript, Tailwind CSS, PostgreSQL and Supabase.
+
+[Live Demo](https://amanzi-watch-topaz.vercel.app) | [GitHub Repository](https://github.com/tekaniknows/AmanziWatch)
+
+### Urban Timeprint — Building Age Classification
+
+Third-place team project at the 2026 Hack4Dev Data Science Hackathon.
+
+Developed a machine learning pipeline using Landsat satellite-derived features to classify building construction periods, exploring cross-city model transfer between Madrid and Amsterdam.
+
+My annual-median preprocessing contribution improved average macro F1 from 70.62% to 71.00%.
 
 **Technologies:** Python, pandas, NumPy, scikit-learn, LightGBM and Jupyter Notebook.
+
+[GitHub Repository](https://github.com/tekaniknows/urban-timeprint)
 
 ## Technical Skills
 
 | Area | Technologies |
 |---|---|
-| Programming | Python, Java, JavaScript, SQL |
-| Frontend | HTML, CSS, JavaScript |
-| Backend & Database | Supabase, PostgreSQL, APIs |
-| AI & Machine Learning | Scikit-learn, LightGBM, pandas, NumPy |
-| Development Tools | Git, GitHub, Jupyter Notebook |
-| Deployment | Cloudflare Pages |
+| Programming | Python, Java, JavaScript, TypeScript, SQL |
+| Frontend | React, HTML, CSS, Tailwind CSS |
+| Backend | FastAPI, Supabase, REST APIs |
+| Databases | PostgreSQL |
+| AI & Machine Learning | scikit-learn, LightGBM, pandas, NumPy |
+| Development Tools | Git, GitHub, VS Code, Jupyter Notebook |
+| Testing | pytest, API Testing |
+| Deployment | Vercel, Render, Cloudflare Pages, GitHub Pages |
+
+## Hackathons & Achievements
+
+- 🥉 Hack4Dev 2026 — Third Place (Team)
+- MICT SETA National Skills Challenge Hackathon — Northern Cape, 2026
+
 
 ## Currently Developing
 
-- Java and backend engineering
-- Data structures and algorithms
-- Machine learning and AI integration
-- Scalable full-stack applications
+- Full-stack software engineering skills
+- Java backend development
+- Artificial intelligence and machine learning
+- Scalable and secure web applications
 
 ## Connect With Me
 
+- [Personal Portfolio](https://tekaniknows.github.io/)
 - [LinkedIn](https://www.linkedin.com/in/tekani-hlongwane-95598a31a/)
-- [Email](mailto:info.tekani1@gmail.com)
 - [Tertiary For All](https://tertiaryforall.co.za)
+- Email: info.tekani1@gmail.com
