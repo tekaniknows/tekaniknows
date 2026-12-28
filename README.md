@@ -1,6 +1,6 @@
 # Hi, I'm Tekani Fortune Hlongwane
 
-**ICT Application Development Student | Full-Stack Development & Applied AI**
+**IT Student | Full-Stack Development & Applied AI**
 
 I'm an IT Student, based in Polokwane, South Africa. I'm building practical software solutions and developing my expertise in full-stack engineering, artificial intelligence and machine learning.
 
