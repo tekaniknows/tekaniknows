@@ -1,9 +1,8 @@
-
 # Hi, I'm Tekani Fortune Hlongwane 👋
 
 IT Student | Full-Stack Developer | Founder of TFA | AI & Machine Learning
 
-I'm an IT student, passionate about software engineering, artificial intelligence and building technology that solves real-world problems.
+I'm an IT student passionate about software engineering, artificial intelligence and building technology that solves real-world problems.
 
 ## Featured Projects
 
@@ -23,6 +22,26 @@ A full-stack tertiary education application assistance platform for South Africa
 **Technologies:** JavaScript, HTML, CSS, PostgreSQL, Supabase, Cloudflare Pages and Brevo.
 
 [Live Platform](https://tertiaryforall.co.za) | [Technical Showcase](https://github.com/tekaniknows/tertiary-for-all)
+
+### FraudShield — Event-Driven Fraud Detection
+
+A full-stack financial fraud detection research prototype combining event-driven architecture, rule-based risk assessment and machine learning.
+
+**Features:**
+- Java Spring Boot REST API
+- Apache Kafka event processing
+- Duplicate event prevention
+- Dead-letter topic and failure handling
+- Machine learning risk classification
+- Fraud investigation and audit records
+- Live transaction analytics
+- Automated API smoke tests
+
+**Technologies:** Java 21, Spring Boot, Apache Kafka, PostgreSQL, Flyway, Python, FastAPI, scikit-learn, React, TypeScript and Docker.
+
+The platform uses synthetic financial data for research and demonstration.
+
+[GitHub Repository & Dashboard Screenshots](https://github.com/tekaniknows/FraudShield)
 
 ### AmanziWatch
 
@@ -60,11 +79,13 @@ My annual-median preprocessing contribution improved average macro F1 from 70.62
 |---|---|
 | Programming | Python, Java, JavaScript, TypeScript, SQL |
 | Frontend | React, HTML, CSS, Tailwind CSS |
-| Backend | FastAPI, Supabase, REST APIs |
-| Databases | PostgreSQL |
+| Backend | Spring Boot, Spring Data JPA, FastAPI, Supabase, REST APIs |
+| Event Streaming | Apache Kafka |
+| Databases | PostgreSQL, Flyway |
 | AI & Machine Learning | scikit-learn, LightGBM, pandas, NumPy |
-| Development Tools | Git, GitHub, VS Code, Jupyter Notebook |
-| Testing | pytest, API Testing |
+| Development Tools | Git, GitHub, VS Code, Jupyter Notebook, Maven |
+| Testing | pytest, unittest, API Testing |
+| Infrastructure | Docker, Docker Compose |
 | Deployment | Vercel, Render, Cloudflare Pages, GitHub Pages |
 
 ## Hackathons & Achievements
@@ -72,11 +93,11 @@ My annual-median preprocessing contribution improved average macro F1 from 70.62
 - 🥉 Hack4Dev 2026 — Third Place (Team)
 - MICT SETA National Skills Challenge Hackathon — Northern Cape, 2026
 
-
 ## Currently Developing
 
-- Full-stack software engineering skills
+- Full-stack software engineering
 - Java backend development
+- Event-driven and distributed systems
 - Artificial intelligence and machine learning
 - Scalable and secure web applications
 
